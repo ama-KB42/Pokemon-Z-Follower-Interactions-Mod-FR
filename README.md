@@ -4,7 +4,7 @@ Ce petit mod ajoute la possibilité de **rentrer/sortir ton Pokémon suiveur à 
 
 ### Fonctionnalités incluses : 
 * **Touche `F6` :** Rentre ou sort le premier Pokémon de ton équipe de sa Poké Ball à tout moment (avec animation et effet sonore).
-* **Touche d'action (`Entrée` / `Espace` / `C`) face à ton Pokémon :**
+* **Touche d'action (Entrée/Espace/C) face à ton Pokémon :**
   * Joue le cri du Pokémon. 
   * Adapte ses **dialogues en français** selon son état de santé (K.O., statut, PV faibles), son niveau de bonheur ou des réactions aléatoires.
 
@@ -19,11 +19,11 @@ Ce petit mod ajoute la possibilité de **rentrer/sortir ton Pokémon suiveur à 
 ### Installation : 
 
 1. **Fermer le jeu** s'il est actuellement ouvert.
-2. **Ouvrir le dossier d'installation** de ton jeu *Pokémon Z* (là où se trouve `Game.exe`), puis ouvrir le sous-dossier **`Data`**.
+2. **Ouvrir le dossier d'installation** de ton jeu *Pokémon Z* (là où se trouve `Game.exe`), puis ouvrir le sous-dossier **Data**.
 3. **Faire une copie de sauvegarde** (par exemple sur ton Bureau) de tes deux fichiers d'origine :
    * `Scripts.rxdata`
    * `CommonEvents.rxdata`
-4. **Copier les deux nouveaux fichiers** fournis avec ce mod (`Scripts.rxdata` et `CommonEvents.rxdata`) et **coller-les dans le dossier `Data`**.
+4. **Copier les deux nouveaux fichiers** fournis avec ce mod (`Scripts.rxdata` et `CommonEvents.rxdata`) et **coller-les dans le dossier Data**.
 5. **Accepter de remplacer** les fichiers existants lorsque Windows le demande.
 6. **Lancer `Game.exe`** normalement et profitez du mod ! 
 
