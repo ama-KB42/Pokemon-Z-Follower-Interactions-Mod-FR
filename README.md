@@ -1,5 +1,4 @@
-# Pokemon-Z-Interactions-Follower-FR 
-# Mod Pokémon Follower & Interactions FR — Pokémon Z (PC - Windows)
+# Mod-Pokémon-Z-Follower-Interactions-FR (PC Windows)
 
 Ce petit mod ajoute la possibilité de **rentrer/sortir ton Pokémon suiveur à volonté** et d'**interagir avec lui** directement sur la carte avec des dialogues en français, des bulles d'émotion et des animations.
 
@@ -19,15 +18,15 @@ Ce petit mod ajoute la possibilité de **rentrer/sortir ton Pokémon suiveur à 
 
 ## 🛠️ Installation (30 secondes)
 
-1. **Ferme le jeu** s'il est actuellement ouvert.
-2. **Ouvre le dossier d'installation** de ton jeu *Pokémon Z* (là où se trouve `Game.exe`), puis ouvre le sous-dossier **`Data`**.
-3. **Fais une copie de sauvegarde** (par exemple sur ton Bureau) de tes deux fichiers d'origine :
+1. **Fermer le jeu** s'il est actuellement ouvert.
+2. **Ouvrir le dossier d'installation** de ton jeu *Pokémon Z* (là où se trouve `Game.exe`), puis ouvrir le sous-dossier **`Data`**.
+3. **Faire une copie de sauvegarde** (par exemple sur ton Bureau) de tes deux fichiers d'origine :
    * `Scripts.rxdata`
    * `CommonEvents.rxdata`
-4. **Copie les deux nouveaux fichiers** fournis avec ce mod (`Scripts.rxdata` et `CommonEvents.rxdata`) et **colle-les dans le dossier `Data`**.
-5. **Accepte de remplacer** les fichiers existants lorsque Windows le demande.
-6. **Lance `Game.exe`** normalement et profite du mod !
-7. 
+4. **Copier les deux nouveaux fichiers** fournis avec ce mod (`Scripts.rxdata` et `CommonEvents.rxdata`) et **coller-les dans le dossier `Data`**.
+5. **Accepter de remplacer** les fichiers existants lorsque Windows le demande.
+6. **Lancer `Game.exe`** normalement et profitez du mod !
+
 
 ## ⚠️ Précautions
 * Ce mod est conçu pour la version PC (Windows).
