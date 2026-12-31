@@ -3,15 +3,12 @@
 
 Ce petit mod ajoute la possibilité de **rentrer/sortir ton Pokémon suiveur à volonté** et d'**interagir avec lui** directement sur la carte avec des dialogues en français, des bulles d'émotion et des animations.
 
----
-
 ## ✨ Fonctionnalités incluses
 * **Touche `F6` :** Rentre ou sort le premier Pokémon de ton équipe de sa Poké Ball à tout moment (avec animation et effet sonore).
 * **Touche d'action (`Entrée` / `Espace` / `C`) face à ton Pokémon :**
   * Joue le cri du Pokémon. 
   * Adapte ses **dialogues en français** selon son état de santé (K.O., statut, PV faibles), son niveau de bonheur ou des réactions aléatoires.
 
----
 
 ## 📦 Contenu de l'archive
 * `Scripts.rxdata`
@@ -19,7 +16,6 @@ Ce petit mod ajoute la possibilité de **rentrer/sortir ton Pokémon suiveur à 
 
 *(Compatible avec la version PC française v2.12 Updated de Pokémon Z. Fonctionne directement sur ta sauvegarde existante sans recommencer le jeu).*
 
----
 
 ## 🛠️ Installation (30 secondes)
 
@@ -31,8 +27,7 @@ Ce petit mod ajoute la possibilité de **rentrer/sortir ton Pokémon suiveur à 
 4. **Copie les deux nouveaux fichiers** fournis avec ce mod (`Scripts.rxdata` et `CommonEvents.rxdata`) et **colle-les dans le dossier `Data`**.
 5. **Accepte de remplacer** les fichiers existants lorsque Windows le demande.
 6. **Lance `Game.exe`** normalement et profite du mod !
-
----
+7. 
 
 ## ⚠️ Précautions
 * Ce mod est conçu pour la version PC (Windows).
